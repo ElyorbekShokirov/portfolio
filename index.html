@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elyor Shokirov — Frontend Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- CURSOR -->
+<div id="cursor-glow"></div>
+<div id="cursor-ring"></div>
+<div id="cursor-dot"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">elyor<span>.</span>dev</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#websites">Websites</a></li>
+    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button id="theme-toggle" onclick="toggleTheme()" title="Rejimni almashtirish" aria-label="Yorug'/Qorong'u rejim">
+    <span id="theme-icon">☀️</span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-circle c1"></div>
+  <div class="hero-bg-circle c2"></div>
+  <div class="hero-content">
+    <div class="status-dot">Available for work</div>
+    <div class="hero-tag">&lt; Frontend Developer /&gt;</div>
+    <h1 class="hero-name">Elyor<br>Shokirov</h1>
+    <div class="hero-title">
+      <span id="typed-text"></span><span class="cursor-blink"></span>
+    </div>
+    <p class="hero-desc">
+      HTML · CSS · JS orqali zamonaviy, tez va chiroyli veb-saytlar yarataman. 
+      Middle darajadagi frontend ishlab chiquvchi sifatida foydalanuvchi tajribasini birinchi o'ringa qo'yaman.
+    </p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn btn-primary">Bog'lanish →</a>
+      <a href="#websites" class="btn btn-outline">Loyihalarim</a>
+    </div>
+  </div>
+
+  <!-- HERO RIGHT VISUAL -->
+  <div class="hero-visual">
+    <div class="hero-card">
+      <div class="hero-card-orb"></div>
+
+      <!-- Floating labels -->
+      <div class="hero-float-el el1">⚡ Middle Dev</div>
+      <div class="hero-float-el el2">✓ Available</div>
+      <div class="hero-float-el el3">{ } clean code</div>
+
+      <div class="dev-card">
+        <div class="dev-card-top">
+          <div class="dev-avatar">👨‍💻</div>
+          <div>
+            <div class="dev-card-name">Elyor Shokirov</div>
+            <div class="dev-card-role">// frontend_developer.js</div>
+          </div>
+        </div>
+
+        <div class="dev-stats">
+          <div class="dev-stat">
+            <div class="dev-stat-num">2+</div>
+            <div class="dev-stat-label">YRS EXP</div>
+          </div>
+          <div class="dev-stat">
+            <div class="dev-stat-num">20+</div>
+            <div class="dev-stat-label">PROJECTS</div>
+          </div>
+          <div class="dev-stat">
+            <div class="dev-stat-num">100%</div>
+            <div class="dev-stat-label">DEDICATION</div>
+          </div>
+          <div class="dev-stat">
+            <div class="dev-stat-num">∞</div>
+            <div class="dev-stat-label">LEARNING</div>
+          </div>
+        </div>
+
+        <div class="dev-stack">
+          <span class="dev-stack-tag">HTML5</span>
+          <span class="dev-stack-tag">CSS3</span>
+          <span class="dev-stack-tag green">JavaScript</span>
+          <span class="dev-stack-tag purple">React</span>
+          <span class="dev-stack-tag">Git</span>
+          <span class="dev-stack-tag purple">Figma</span>
+        </div>
+
+        <div class="dev-status-bar">Open to work · Tashkent, UZ</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-header reveal">
+    <div class="section-label">01. // about</div>
+    <h2 class="section-title">Men <span class="accent">haqimda</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>Salom! Men <strong>Elyor Shokirov</strong> — veb-ishlab chiqishga ishtiyoqli <strong>Frontend Developer</strong>man. Zamonaviy veb texnologiyalar bilan ishlash meni ilhomlantiradi.</p>
+      <p>HTML, CSS va JavaScript orqali pixel-perfect dizaynlarni hayotga tatbiq etish — bu mening kuchli tomonim. Animatsiyalar, interaktiv interfeys va toza kod yozish ustuvorliklarimdan biri.</p>
+      <p>Ingliz va o'zbek tillarini <strong>erkin</strong> egallagan holda, xalqaro jamoalar bilan ishlashga tayyorman. Har kuni yangi narsalar o'rganib, professional sifatimni oshirishda davom etmoqdaman.</p>
+    </div>
+    <div class="about-code reveal">
+      <div class="code-content">
+        <span class="code-line"><span class="code-key">const</span> <span class="code-obj">developer</span> = {</span>
+        <span class="code-line code-indent"><span class="code-key">name</span>: <span class="code-str">"Elyor Shokirov"</span>,</span>
+        <span class="code-line code-indent"><span class="code-key">level</span>: <span class="code-str">"Middle"</span>,</span>
+        <span class="code-line code-indent"><span class="code-key">skills</span>: [</span>
+        <span class="code-line code-indent2"><span class="code-str">"HTML5"</span>, <span class="code-str">"CSS3"</span>, <span class="code-str">"JavaScript"</span></span>
+        <span class="code-line code-indent">],</span>
+        <span class="code-line code-indent"><span class="code-key">languages</span>: [<span class="code-str">"Uzbek"</span>, <span class="code-str">"English"</span>],</span>
+        <span class="code-line code-indent"><span class="code-key">passion</span>: <span class="code-str">"Clean UI &amp; Animations"</span>,</span>
+        <span class="code-line code-indent"><span class="code-key">openToWork</span>: <span class="code-num">true</span></span>
+        <span class="code-line">};</span>
+        <br>
+        <span class="code-line code-comment">// hozir qanday holda?</span>
+        <span class="code-line"><span class="code-obj">developer</span>.<span class="code-key">coffee</span>++; <span class="code-comment">// ☕</span></span>
+        <span class="code-line"><span class="code-obj">developer</span>.<span class="code-key">learning</span>(); <span class="code-comment">// har kuni</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-header reveal">
+    <div class="section-label">02. // skills</div>
+    <h2 class="section-title">Ko'nikma<span class="accent">larim</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card reveal" style="--w: 85%">
+      <div class="skill-icon">&lt;/&gt;</div>
+      <div class="skill-name">HTML5</div>
+      <div class="skill-level">Semantic markup · Accessibility · SEO</div>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+    <div class="skill-card reveal" style="--w: 80%">
+      <div class="skill-icon">{}</div>
+      <div class="skill-name">CSS3</div>
+      <div class="skill-level">Flexbox · Grid · Animations · Responsive</div>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+    <div class="skill-card reveal" style="--w: 75%">
+      <div class="skill-icon">JS</div>
+      <div class="skill-name">JavaScript</div>
+      <div class="skill-level">ES6+ · DOM · Async · APIs</div>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+    <div class="skill-card reveal" style="--w: 90%">
+      <div class="skill-icon">UZ</div>
+      <div class="skill-name">O'zbek tili</div>
+      <div class="skill-level">Ona tili · Ravon</div>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+    <div class="skill-card reveal" style="--w: 75%">
+      <div class="skill-icon">EN</div>
+      <div class="skill-name">Ingliz tili</div>
+      <div class="skill-level">Reading · Writing · Speaking</div>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+    <div class="skill-card reveal" style="--w: 70%">
+      <div class="skill-icon">UI</div>
+      <div class="skill-name">UI/UX Design</div>
+      <div class="skill-level">Figma · Responsive layouts · Motion</div>
+      <div class="skill-bar"><div class="skill-fill"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WEBSITES -->
+<section id="websites">
+  <div class="section-header reveal">
+    <div class="section-label">03. // projects</div>
+    <h2 class="section-title">Web <span class="accent">Sites</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="websites-grid" id="projects-grid">
+    <!-- dynamic -->
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+  <div class="section-header reveal">
+    <div class="section-label">04. // achievements</div>
+    <h2 class="section-title">Sertifikat<span class="accent">larim</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="certs-grid">
+    <div class="cert-card reveal">
+      <div class="cert-badge">🎓</div>
+      <div class="cert-platform">COURSERA</div>
+      <div class="cert-name">Web Development Certificate</div>
+      <div class="cert-date">// Tasdiqlangan sertifikat</div>
+      <a href="https://www.coursera.org/account/accomplishments/verify/NNM2OZJ5QWBH" target="_blank" class="cert-link">→ Sertifikatni ko'rish</a>
+    </div>
+    <div class="cert-card reveal">
+      <div class="cert-badge">🏅</div>
+      <div class="cert-platform">ITSTUDY.UZ</div>
+      <div class="cert-name">IT Study Sertifikati — I</div>
+      <div class="cert-date">// Tasdiqlangan sertifikat</div>
+      <a href="https://itstudy.uz/certificate?id=425575f9-bad0-4d0f-0803-08dd75d55a82" target="_blank" class="cert-link">→ Sertifikatni ko'rish</a>
+    </div>
+    <div class="cert-card reveal">
+      <div class="cert-badge">🏆</div>
+      <div class="cert-platform">ITSTUDY.UZ</div>
+      <div class="cert-name">IT Study Sertifikati — II</div>
+      <div class="cert-date">// Tasdiqlangan sertifikat</div>
+      <a href="https://itstudy.uz/certificate?id=f713aa90-a865-4fd3-a6f8-08de9c3ffd1c" target="_blank" class="cert-link">→ Sertifikatni ko'rish</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header reveal">
+    <div class="section-label">05. // contact</div>
+    <h2 class="section-title">Bog'<span class="accent">lanish</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="contact-container">
+    <div class="contact-info reveal">
+      <h3>Muloqot qilaylik!</h3>
+      <p>Yangi loyiha, hamkorlik yoki shunchaki salomlashish uchun men bilan bog'lanishingiz mumkin. Har doim xabaringizga javob beraman.</p>
+      <div class="contact-links">
+        <a href="https://instagram.com/elyor.livee" target="_blank" class="contact-link">
+          <div class="contact-link-icon">📸</div>
+          <div class="contact-link-info">
+            <div class="contact-link-type">Instagram</div>
+            <div class="contact-link-value">@elyor.livee</div>
+          </div>
+          <div class="contact-arrow">→</div>
+        </a>
+        <a href="https://t.me/elyorbekxx" target="_blank" class="contact-link">
+          <div class="contact-link-icon">✈️</div>
+          <div class="contact-link-info">
+            <div class="contact-link-type">Telegram</div>
+            <div class="contact-link-value">@elyorbekxx</div>
+          </div>
+          <div class="contact-arrow">→</div>
+        </a>
+        <a href="https://github.com/ElyorbekShokirov" target="_blank" class="contact-link">
+          <div class="contact-link-icon">🐙</div>
+          <div class="contact-link-info">
+            <div class="contact-link-type">GitHub</div>
+            <div class="contact-link-value">ElyorbekShokirov</div>
+          </div>
+          <div class="contact-arrow">→</div>
+        </a>
+      </div>
+    </div>
+    <div class="contact-form-side reveal">
+      <h3>// xabar yuborish</h3>
+      <div class="form-group">
+        <label class="form-label">NAME</label>
+        <input class="form-input" type="text" placeholder="Ismingiz" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">EMAIL</label>
+        <input class="form-input" type="email" placeholder="email@example.com" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">MESSAGE</label>
+        <textarea class="form-textarea" placeholder="Xabaringiz..."></textarea>
+      </div>
+      <button class="form-submit" onclick="submitForm(this)">Xabar yuborish →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-text">© 2025 <span>Elyor Shokirov</span> — elyor<span>.dev</span></div>
+  <div class="footer-text">// Built with HTML · CSS · JS</div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <h3>// Loyiha qo'shish</h3>
+    <input type="text" id="proj-name" placeholder="Loyiha nomi" />
+    <input type="text" id="proj-desc" placeholder="Qisqacha tavsif" />
+    <input type="text" id="proj-url" placeholder="Live URL (ixtiyoriy)" />
+    <input type="text" id="proj-github" placeholder="GitHub URL (ixtiyoriy)" />
+    <input type="text" id="proj-emoji" placeholder="Emoji (masalan: 🌐)" />
+    <div class="modal-btns">
+      <button class="modal-btn save" onclick="saveProject()">Saqlash</button>
+      <button class="modal-btn cancel" onclick="closeModal()">Bekor qilish</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
